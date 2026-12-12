@@ -59,6 +59,8 @@ export const projects: Project[] = [
     description:
       "Browser-based ATS resume evaluator that parses PDF resumes client-side using PDF.js, scores keyword alignment against job descriptions, and generates actionable optimization feedback.",
     tech: ["JavaScript", "PDF.js", "LLM API", "HTML5/CSS3"],
+    liveUrl: "https://the-sachin1.github.io/Ai-resume-analyzer/",
+    liveLabel: "Live Demo",
     codeUrl: "https://github.com/The-Sachin1",
     codeLabel: "Source Code",
     accent: "emerald",
